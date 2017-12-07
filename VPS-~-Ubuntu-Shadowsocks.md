@@ -68,4 +68,9 @@ WantedBy=multi-user.target
 > 启动Shadowsocks  
 
 `sudo systemctl start shadowsocks-server`
+    
+## 下载安装shadowsocks客户端
 
+### 这里搜集了win/mac/android 三种客户端   
+### 在客户端里配置与服务端配置文件对应的连接信息  
+### 一切都正常情况下就可以尽情Google了
